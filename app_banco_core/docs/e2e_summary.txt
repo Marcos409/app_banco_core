@@ -1,0 +1,59 @@
+# Resumen E2E Ecosistema Banco Confianza
+
+## FLUJO_1: P EXITOSO (7/7)
+- [OK] 1.1 Login Cliente: OK
+- [OK] 1.2 Perfil Cliente: OK
+- [OK] 1.3 Login Asesor 0001: OK
+- [OK] 1.4 Auth/Me: OK
+- [OK] 1.5 Login FV 123456: OK
+- [OK] 1.6 DB cliente existe: OK
+- [OK] 1.7 DB usuario_cliente activo: OK
+
+## FLUJO_2: P EXITOSO (9/9)
+- [OK] 2.1 Crear solicitud: OK
+- [OK] 2.2 DB solicitud existe: OK
+- [OK] 2.3 Asesor lista solicitudes: OK
+- [OK] 2.4 Nota interna: OK
+- [OK] 2.5 Consulta buro: OK
+- [OK] 2.6 Estado -> en_evaluacion: OK
+- [OK] 2.7 Comite aprueba: OK
+- [OK] 2.8 Cliente lista solicitudes: OK
+- [OK] 2.9 Cliente detalle solicitud: OK
+
+## FLUJO_3: P EXITOSO (4/4)
+- [OK] 3.1 Listar cartera: OK
+- [OK] 3.2 Marcar visita: OK
+- [OK] 3.3 DB visita actualizada: OK
+- [OK] 3.4 Ficha cliente: OK
+
+## FLUJO_4: P EXITOSO (5/5)
+- [OK] 4.1 Login cliente 12345678: OK
+- [OK] 4.2 Creditos activos: OK
+- [OK] 4.3 Cronograma: OK
+- [OK] 4.4 Pago registrado: OK
+- [OK] 4.5 DB operacion: OK
+
+## FLUJO_5: P EXITOSO (4/4)
+- [OK] 5.1 Lista mora: OK
+- [OK] 5.2 Accion cobranza: OK
+- [OK] 5.3 DB acciones_cobranza: OK
+- [OK] 5.4 DB alertas_cartera: OK
+
+## FLUJO_6: P EXITOSO (5/5)
+- [OK] 6.1 Listar alertas: OK
+- [OK] 6.3 Marcar leida: OK
+- [OK] 6.2 Conteo no leidas: OK
+- [OK] 6.5 Cliente notificaciones: OK
+- [OK] 6.4 DB notificaciones: OK
+
+## FLUJO_7: P EXITOSO (4/4)
+- [OK] 7.1 Creditos: OK
+- [OK] 7.2 Cronograma: OK
+- [OK] 7.3 Movimientos: OK
+- [OK] 7.4 DB verificacion: OK
+
+## FLUJO_8: P EXITOSO (4/4)
+- [OK] 8.1 Productividad: OK
+- [OK] 8.2 DB cartera_vencida_cache: OK
+- [OK] 8.2b DB cartera_diaria hoy: OK
+- [OK] 8.2c DB solicitudes mes: OK

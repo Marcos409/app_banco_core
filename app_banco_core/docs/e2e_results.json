@@ -1,0 +1,250 @@
+{
+  "FLUJO_1": {
+    "steps": [
+      {
+        "step": "1.1 Login Cliente",
+        "status": "OK",
+        "cliente": "Maria Flores Lazo"
+      },
+      {
+        "step": "1.2 Perfil Cliente",
+        "status": "OK"
+      },
+      {
+        "step": "1.3 Login Asesor 0001",
+        "status": "OK"
+      },
+      {
+        "step": "1.4 Auth/Me",
+        "status": "OK"
+      },
+      {
+        "step": "1.5 Login FV 123456",
+        "status": "OK"
+      },
+      {
+        "step": "1.6 DB cliente existe",
+        "status": "OK"
+      },
+      {
+        "step": "1.7 DB usuario_cliente activo",
+        "status": "OK"
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_2": {
+    "steps": [
+      {
+        "step": "2.1 Crear solicitud",
+        "status": "OK",
+        "id": "a642ac39-a668-46de-9151-08c3ad6303da",
+        "exp": "EXP-A642AC39"
+      },
+      {
+        "step": "2.2 DB solicitud existe",
+        "status": "OK",
+        "data": {
+          "id": "a642ac39-a668-46de-9151-08c3ad6303da",
+          "estado": "enviado",
+          "canal": "cliente"
+        }
+      },
+      {
+        "step": "2.3 Asesor lista solicitudes",
+        "status": "OK",
+        "total": 13
+      },
+      {
+        "step": "2.4 Nota interna",
+        "status": "OK"
+      },
+      {
+        "step": "2.5 Consulta buro",
+        "status": "OK",
+        "calif": "NORMAL"
+      },
+      {
+        "step": "2.6 Estado -> en_evaluacion",
+        "status": "OK"
+      },
+      {
+        "step": "2.7 Comite aprueba",
+        "status": "OK"
+      },
+      {
+        "step": "2.8 Cliente lista solicitudes",
+        "status": "OK",
+        "total": 13
+      },
+      {
+        "step": "2.9 Cliente detalle solicitud",
+        "status": "OK",
+        "estado": "aprobado"
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_3": {
+    "steps": [
+      {
+        "step": "3.1 Listar cartera",
+        "status": "OK",
+        "total": 20
+      },
+      {
+        "step": "3.2 Marcar visita",
+        "status": "OK"
+      },
+      {
+        "step": "3.3 DB visita actualizada",
+        "status": "OK"
+      },
+      {
+        "step": "3.4 Ficha cliente",
+        "status": "OK"
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_4": {
+    "steps": [
+      {
+        "step": "4.1 Login cliente 12345678",
+        "status": "OK"
+      },
+      {
+        "step": "4.2 Creditos activos",
+        "status": "OK",
+        "count": 1
+      },
+      {
+        "step": "4.3 Cronograma",
+        "status": "OK",
+        "cuotas": 10
+      },
+      {
+        "step": "4.4 Pago registrado",
+        "status": "OK"
+      },
+      {
+        "step": "4.5 DB operacion",
+        "status": "OK"
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_5": {
+    "steps": [
+      {
+        "step": "5.1 Lista mora",
+        "status": "OK",
+        "total": 240
+      },
+      {
+        "step": "5.2 Accion cobranza",
+        "status": "OK"
+      },
+      {
+        "step": "5.3 DB acciones_cobranza",
+        "status": "OK"
+      },
+      {
+        "step": "5.4 DB alertas_cartera",
+        "status": "OK",
+        "count": 240
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_6": {
+    "steps": [
+      {
+        "step": "6.1 Listar alertas",
+        "status": "OK",
+        "total": 8
+      },
+      {
+        "step": "6.3 Marcar leida",
+        "status": "OK"
+      },
+      {
+        "step": "6.2 Conteo no leidas",
+        "status": "OK",
+        "count": 2
+      },
+      {
+        "step": "6.5 Cliente notificaciones",
+        "status": "OK",
+        "count": 24
+      },
+      {
+        "step": "6.4 DB notificaciones",
+        "status": "OK",
+        "count": 27
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_7": {
+    "steps": [
+      {
+        "step": "7.1 Creditos",
+        "status": "OK",
+        "count": 1
+      },
+      {
+        "step": "7.2 Cronograma",
+        "status": "OK",
+        "cuotas": 10
+      },
+      {
+        "step": "7.3 Movimientos",
+        "status": "OK",
+        "count": 5
+      },
+      {
+        "step": "7.4 DB verificacion",
+        "status": "OK",
+        "creditos": 1,
+        "cronograma": 10,
+        "movimientos": 7
+      }
+    ],
+    "status": "EXITOSO"
+  },
+  "FLUJO_8": {
+    "steps": [
+      {
+        "step": "8.1 Productividad",
+        "status": "OK",
+        "asesores": 0
+      },
+      {
+        "step": "8.2 DB cartera_vencida_cache",
+        "status": "OK",
+        "count": 0
+      },
+      {
+        "step": "8.2b DB cartera_diaria hoy",
+        "status": "OK",
+        "count": 0
+      },
+      {
+        "step": "8.2c DB solicitudes mes",
+        "status": "OK",
+        "data": [
+          {
+            "estado": "aprobado",
+            "c": 8
+          },
+          {
+            "estado": "enviado",
+            "c": 5
+          }
+        ]
+      }
+    ],
+    "status": "EXITOSO"
+  }
+}
